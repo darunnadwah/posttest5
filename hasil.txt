@@ -1,0 +1,3 @@
+jcdvcgm
+teks asli : jendela
+menggunakan metode penggeseran tr dimana kita perlu menyebutkan huruf sumber lalu menyebutkan jumlah pergeseran
